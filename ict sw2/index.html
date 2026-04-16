@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classmate Directory for ICT10</title>
+    
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #fdfaf6;
+            display: flex;
+            justify-content: center;
+            padding: 50px 20px;
+        }
+        .card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            width: 100%;
+            max-width: 500px;
+        }
+        h2 { color: #8da9c4; text-align: center; margin-bottom: 25px; }
+        
+        .input-box {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 25px;
+        }
+        input {
+            padding: 12px;
+            border: 1px solid #eee;
+            border-radius: 10px;
+            background: #fcfcfc;
+        }
+        button {
+            padding: 12px;
+            background-color: #8da9c4;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        button:hover { background-color: #7a97b2; transform: translateY(-1px); }
+        
+        .intro-text {
+            padding: 12px;
+            margin-bottom: 10px;
+            background: #f9fbff;
+            border-left: 4px solid #8da9c4;
+            border-radius: 5px;
+            font-size: 0.95rem;
+            color: #8da9c4; 
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h2>Add Your Classmates</h2>
+        
+        <div class="input-box">
+            <input type="text" id="input-name" placeholder="Name">
+            <input type="text" id="input-section" placeholder="Section">
+            <input type="text" id="input-subject" placeholder="Favorite Subject">
+            <button py-click="add_classmate_from_ui">Add Classmate</button>
+        </div>
+
+        <hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;">
+        <h3 style="color: #4a4e69;">Registered Classmates:</h3>
+        <div id="output-list"></div>
+    </div>
+
+    <py-script src="./main.py"></py-script>
+
+</body>
+</html>
